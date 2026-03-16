@@ -1,0 +1,19 @@
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.aside{
+    flex: 1;
+    background-color: #f4f4f4; /*cor daquele container*/
+    padding: 20px; /*espaço da borda*/
+    border-left: 2px solid #ccc; /*borda*/
+    min-width: 200px; /*idependente da tela, ele terá esse px de tamanho*/
+}

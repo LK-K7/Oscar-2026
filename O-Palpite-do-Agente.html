@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style.css">
+    <title>O Palpite do Agente</title>
+</head>
+<body>
+     <header class="header">
+        <img src="./img.html/trofeu.jpg" alt="Troféu"
+        width="150">
+        <h2>Oscar 2026</h2>
+        <nav>
+            <ul><a href="Início.html">Início</a></ul>
+            <ul><a href="A-Missão-em-Recife.html">A Missão em Recife</a></ul>
+            <ul><a href="Dossiê-de-Categorias.html">Dossiê de Categorias</a></ul>
+            <ul><a href="Dados-Técnicos.html">Dados Técnicos</a></ul>
+            <ul><a href="O-Palpite-do-Agente.html">O Palpite do Agente</a></ul>
+        </nav>
+    </header>
+
+    <h2>Formulário de Palpites - Oscar 2026</h2>
+    
+    <form>
+        <!-- dados Pessoais -->
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+            
+            <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" name="nome" required><br><br>
+            
+            <label for="email">E-mail:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            
+            <label for="senha">Código de Acesso:</label><br>
+            <input type="password" id="senha" name="senha"><br><br>
+            
+            <label for="data">Data que assistiu ao filme:</label><br>
+            <input type="date" id="data" name="data"><br>
+        </fieldset>
+        
+        <br>
+        
+        <!-- palpites -->
+        <fieldset>
+            <legend>Palpites</legend>
+            
+            <label for="filme">Seleção de categoria (filme favorito):</label><br>
+            <select id="filme" name="filme">
+                <option value="">Selecione um filme</option>
+                <option value="hamnet">Hamnet</option>
+                <option value="marty">Marty Supreme</option>
+                <option value="batalha">Uma Batalha Após a Outra</option>
+                <option value="valor">Valor Sentimental</option>
+                <option value="f1">F1</option>
+                <option value="pecadores">Pecadores</option>
+                <option value="frankenstein">Frankenstein</option>
+                <option value="sonhos">Sonhos de Trem</option>
+                <option value="bugonia">Bugonia</option>
+                <option value="agente">O Agente Secreto</option>
+            </select><br><br>
+            
+            <label>Escolha de ator favorito:</label><br>
+            <input type="radio" id="ator1" name="ator" value="paul">
+            <label for="ator1">Paul Mescal (Hamnet)</label><br>
+            <input type="radio" id="ator2" name="ator" value="jessie">
+            <label for="ator2">Jessie Buckley (Hamnet)</label><br>
+            <input type="radio" id="ator3" name="ator" value="timothee">
+            <label for="ator3">Timothée Chalamet (Marty Supreme)</label><br>
+            <input type="radio" id="ator4" name="ator" value="leonardo">
+            <label for="ator4">Leonardo DiCaprio (One Battle After Another)</label><br>
+            <input type="radio" id="ator5" name="ator" value="renate">
+            <label for="ator5">Renate Reinsve (Valor Sentimental)</label><br><br>
+            
+            <label for="confianca">Nível de confiança na vitória brasileira:</label><br>
+            <input type="range" id="confianca" name="confianca" min="0" max="100" value="50"><br><br>
+            
+            <label for="justificativa">Área para justificativa técnica:</label><br>
+            <textarea id="justificativa" name="justificativa" rows="4" cols="40" placeholder="Digite sua justificativa..."></textarea><br><br>
+            
+            <input type="submit" value="Enviar Palpites">
+        </fieldset>
+    </form>
+
+    <footer class="footer">
+        <p>&copy; Oscar 2026</p>
+         <address>
+            <a href="mailto:laryssaketlly170@gmail.com">Entre em contato</a>
+        </address>
+        <p>Desenvolvido por; L.K</p>
+        Data da cerimônia <time datetime="2026-03-15">15 de Março de 2026</time>
+    </footer>
+</body>
+</html>
